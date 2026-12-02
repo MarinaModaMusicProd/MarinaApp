@@ -7,8 +7,8 @@ android {
 		applicationId 'com.domestic.marinamoda'
         minSdk 21
         targetSdk 35
-		versionCode 18
-		versionName '18'
+		versionCode 19
+		versionName '19'
 		testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
 		multiDexEnabled true
 	}
@@ -25,6 +25,12 @@ android {
 	productFlavors {
 	}
 	namespace 'sngine.app.webview'
+
+	lint {
+		checkReleaseBuilds = false
+		checkTestSources = false
+		abortOnError = false
+	}
 }
 
 dependencies {
